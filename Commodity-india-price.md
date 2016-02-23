@@ -1,4 +1,4 @@
-http://agmarknet.nic.in/rep1newx1_todayTamil.asp?dt=22/02/2016
+http://agmarknet.nic.in/rep1newx1_today.asp
 
 https://data.gov.in/catalog/current-daily-price-various-commodities-various-markets-mandis/api
 
